@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8"/>
+        <link rel="stylesheet" href="{{ url_for('static', filename='register.css') }}">
+    </head>
+    <body>
+        <div class="LOGIN">
+            <div class="overlap-wrapper">
+                <div class="overlap">
+                    <div class="text-wrapper-2">SIGN UP</div>
+                    <form action="/register" method="POST">
+                        <div class="group">
+                            <div class="overlap-group">
+                                <div class="rectangle">
+                                    <input type="text" id="username" name="username" placeholder="Enter Username" />
+                                </div>
+                                <div class="div">
+                                    <input type="password" id="password" name="password" placeholder="Enter Password" />
+                                </div>
+                                <div class="div-wrapper">
+                                    <button type="submit" class="continue-button">CONTINUE</button>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

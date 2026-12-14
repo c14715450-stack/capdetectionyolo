@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='frontpagestyle.css') }}">
+  </head>
+  <body>
+    <div class="frontpage">
+      <div class="div">
+        <div class="overlap-group">
+          <div class="text-wrapper">PET MATCH</div>
+          <div class="overlap">
+            <button class="proceed-button" onclick="proceed()">Proceed</button>
+          </div>
+        </div>
+        <div class="element-pug-dog"></div>
+      </div>
+    </div>
+    <script>
+      function proceed() {
+        window.location.href = "{{ url_for('register') }}"; // Navigate to the Flask route
+      }
+    </script>
+    <style>
+      .proceed-button {
+        background-color: #6cbdae8f; 
+        color: rgb(255, 255, 255);
+        border: 5px solid transparent;
+        padding: 25px 170px;
+        font-size: 40px;
+        cursor: pointer;
+        border-radius: 20px;
+      }
+
+      .proceed-button:hover {
+        background-color: #8dc2b0;
+      }
+    </style>
+  </body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

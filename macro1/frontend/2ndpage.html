@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="{{ url_for('static', filename='2ndpagestyle.css') }}">
+
+  <title>Pet Categories</title>
+</head>
+<body>
+  <div class="element-page">
+    <div class="element-nd-page">
+      <div class="overlap-group">
+        <div class="text-wrapper">PET CATEGORIES</div>
+      </div>
+      
+      <!-- Clickable images wrapped in anchor tags -->
+      <a href="{{ url_for('questions') }}" class="image-link">
+        <div class="image-container istockphoto"></div>
+      </a>
+      <a href="{{ url_for('questions') }}" class="image-link">
+        <div class="image-container colorful"></div>
+      </a>
+      
+      <a href="{{ url_for('questions') }}" class="image-link">
+        <div class="image-container element"></div>
+      </a>
+    </div>
+  </div>
+</body>
+</html>

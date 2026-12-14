@@ -1,0 +1,75 @@
+.frontpage {
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 105%;
+  }
+  
+  .frontpage .div {
+    background-color: #05726b;
+    overflow: hidden;
+    width: 1440px;
+    height: 900px;
+    position: relative;
+  }
+  
+  .frontpage .overlap-group {
+    position: absolute;
+    width: 6060px;
+    height: 900px;
+    top: 0;
+    left: 0;
+    background-color:#05726b;
+  }
+  
+  .frontpage .text-wrapper {
+    position: absolute;
+    width: 545px;
+    top: 295px;
+    left: 30px;
+    font-family: "Indie Flower-Regular", Helvetica;
+    font-weight: 400;
+    color: #ffffff;
+    font-size: 105px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+  }
+  
+  .frontpage .overlap {
+    position: absolute;
+    width: 524px;
+    height: 105px;
+    top: 534px;
+    left: 60px;
+    background-color:#05726b;
+    border-radius: 35px;
+  }
+  
+  .frontpage .text-wrapper-2 {
+    position: absolute;
+    width: 321px;
+    top: 14px;
+    left: 102px;
+    font-family: "Holtwood One SC-Regular", Helvetica;
+    font-weight: 400;
+    color: #000000;
+    font-size: 48px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+  }
+  
+  .frontpage .element-pug-dog {
+    position: absolute;
+    width: 840px;
+    height: 960px;
+    top: 0;
+    left: 649px;
+    background-image: url('/static/images/pug.png');
+    background-size: cover;
+    background-position: 50% 50%;
+  }

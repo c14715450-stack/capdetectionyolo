@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Preferences</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='3rdpage.css') }}">
+    <script>
+        const testDogImage = "{{ url_for('static', filename='images/testdog.png') }}";
+    </script>
+    <script src="{{ url_for('static', filename='3rdpage.js') }}"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Pet Preferences</h1>
+        
+        <ul>
+            {% for pet in pets %}
+                <li>{{ pet[1] }} prefers a {{ pet[2] }} pet of size {{ pet[3] }}</li>
+            {% endfor %}
+        </ul>
+        
+        <!-- Question 1 -->
+        <div class="question">
+            <p>What type of pet do you like?</p>
+            <label><input type="radio" name="pet-type" value="dog"> obedient and friendly</label><br>
+            <label><input type="radio" name="pet-type" value="cat"> active and energetic</label><br>
+            <label><input type="radio" name="pet-type" value="bird"> lazy </label>
+        </div>
+        
+        <!-- Question 2 -->
+        <div class="question">
+            <p>What size do you prefer?</p>
+            <label><input type="radio" name="size" value="small"> Small</label><br>
+            <label><input type="radio" name="size" value="large"> Large</label>
+        </div>
+        
+        <!-- Image Section -->
+        <div id="pet-image" class="image-section">
+            <!-- Images will be displayed here based on user choices -->
+        </div>
+    </div>
+
+    <script src="3rdpage.js"></script>
+</body>
+</html>

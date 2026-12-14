@@ -1,0 +1,74 @@
+.element-page{
+    background-color: #05726b;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 101%;
+}
+.element-page .element-nd-page {
+    background-color: #05726b;
+    width: 1440px;
+    height: 726px;
+    position: relative;
+}
+.element-page .overlap-group {
+    position:absolute;
+    width:907px;
+    height: 124px;
+    top: 63px;
+    left: 309px;
+    background-color: #6cbdae8f;
+    border-radius: 20px;
+}
+.element-page .text-wrapper {
+    position: absolute;
+    width: 386px;
+    top: 33px;
+    left: 270px;
+    font-family:"RocknRoll One-Regular",Helvetica;
+    font-weight: 400;
+    color: #ffffff;
+    font-size: 40px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+}
+.element-page .istockphoto{
+    position: absolute;
+    width: 389px;
+    height: 394px;
+    top: 309px;
+    left: 50px;
+    border: 1px solid;
+    border-color:#000000;
+    box-shadow: 0px 4px 4px #00000040;
+    background-image:url(catselect.jpg);
+    background-size: cover;
+    background-position: 50% 50%;
+}
+.element-page .colorful{
+    position: absolute;
+    width: 408px;
+    height: 394px;
+    top: 309px;
+    left: 987px;
+    border: 1px solid;
+    border-color:#000000;
+    box-shadow: 0px 4px 4px #00000040;
+    background-image:url(parrotselect.jpg);
+    background-size: cover;
+    background-position: 50% 50%;
+}
+.element-page .element{
+    position: absolute;
+    width: 410px;
+    height: 394px;
+    top: 309px;
+    left: 508px;
+    border: 1px solid;
+    border-color:#000000;
+    box-shadow: 0px 4px 4px #00000040;
+    background-image:url(dogselect.jpg);
+    background-size: cover;
+    background-position: 50% 50%;
+}

@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffffff;
+    height: 100vh;
+    margin: 0;
+    background-color:#05726b;
+}
+
+.container {
+    background-color:#6cbdae8f;
+    padding: 140px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(27, 20, 20, 0.1);
+    width: 700px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 100px;
+}
+
+.question p {
+    margin: 10px 0;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.image-section {
+    margin-top: 50px;
+    text-align: center;
+}
+
+img {
+    width: 100%;
+    max-width: 400px;
+    display:none;
+}
